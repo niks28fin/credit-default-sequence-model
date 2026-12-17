@@ -1,0 +1,19 @@
+# environment
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# data and large artifacts (too big for GitHub, re-creatable)
+data/
+models/
+mlruns/
+reports/predictions/
+*.parquet
+*.npy
+*.pt
+*.pkl
+
+# secrets
+kaggle.json
+.env
